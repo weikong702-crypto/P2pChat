@@ -1,0 +1,5 @@
+2025/10/01 ÖÜÈý 20:21:34.80: Starting P2P Chat GUI application... 
+java version "17" 2021-09-14 LTS
+Java(TM) SE Runtime Environment (build 17+35-LTS-2724)
+Java HotSpot(TM) 64-Bit Server VM (build 17+35-LTS-2724, mixed mode, sharing)
+ERROR: JavaFX SDK not found at C:\project\P2pChat-main\javafx-sdk-17.0.16\lib 
