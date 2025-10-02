@@ -80,11 +80,8 @@ check-javafx.bat
 
 3. **手动安装JavaFX：**
    - 下载JavaFX SDK：https://openjfx.io/
-   - 解压到某个目录（如：`C:\javafx-sdk-17.0.2`）
-   - 运行：
-   ```cmd
-   java --module-path "C:\javafx-sdk-17.0.2\lib" --add-modules javafx.controls,javafx.fxml -jar target\p2p-chat-1.0-SNAPSHOT.jar
-   ```
+   - 解压到该文件夹下
+   - 运行：直接运行start.bat
 
 ### 问题2：找不到JAR文件
 
